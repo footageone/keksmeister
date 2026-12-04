@@ -97,7 +97,7 @@
     "@vitest/coverage-v8": "5.1.2",
     "happy-dom": "21.0.4",
     "husky": "9.1.7",
-    "marked": "18.3.0",
+    "marked": "18.4.0",
     "terser": "5.51.4",
     "typescript": "7.0.2",
     "vite": "8.4.0",
